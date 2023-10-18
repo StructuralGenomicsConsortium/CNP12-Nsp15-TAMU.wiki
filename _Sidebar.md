@@ -7,7 +7,7 @@
 
 ### Structure-Activity Relationships
 
-[[What is Known About Nsp13 (Helicase)]]
+[[What is Known About Nsp15 (ribonuclease)]]
 
 [[Biological Data Not Yet Incorporated into this Wiki]]
 
@@ -32,7 +32,7 @@
 
 [[Control Compounds]]
 
-[[Other Sources/Studies of Nsp13 Binders/Inhibitors]]
+[[Other Sources/Studies of Nsp15 Binders/Inhibitors]]
 
 ### Sources of Data
 
