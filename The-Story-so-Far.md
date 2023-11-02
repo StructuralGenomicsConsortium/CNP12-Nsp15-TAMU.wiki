@@ -33,4 +33,4 @@ Software such as "DataWarrior", and "ChemDraw" were also used.
 
 ### **Hits Repurchase and Retesting**
 
-Dr.Anwar Hossain repurchased and registered these [compounds]() following the SOP: Core-D purchase > Receive at the UNC/UCL > Register at the signals for RA ID > Make stocks > Ship to the biologist for screening, and shipped the compounds to Dr. Inna Krieger for re-testing.   
+Dr.Anwar Hossain repurchased and stocked these[compounds]() following the SOP: Core-D purchase > Receive at the UNC/UCL > Register at the signals for RA ID > Make stocks > Ship to the biologist for screening, and shipped one [stock]() to Dr. Inna Krieger for re-testing.   
