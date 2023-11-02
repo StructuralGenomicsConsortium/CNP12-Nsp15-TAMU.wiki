@@ -9,8 +9,6 @@
 
 [[What is Known About Nsp15 (ribonuclease)]]
 
-[[Biological Data Not Yet Incorporated into this Wiki]]
-
 ### Generative Predictions vs Docking
 
 [[Strategy and Comparison of Approaches]]
