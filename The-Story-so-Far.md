@@ -19,10 +19,12 @@ Available and Affordable.
 
 Some online tools (free of charge) were used to assist with triage:
 
-https://stoplight.mml.unc.edu/
+[Stoplight](https://stoplight.mml.unc.edu/)
 
-http://www.swissadme.ch/
+[Swissadme](http://www.swissadme.ch/)
 
-https://liability.mml.unc.edu/
+[Liability](https://liability.mml.unc.edu/)
 
-https://advisor.bkslab.org/
+[Aggregation Adivsor](https://advisor.bkslab.org/)
+
+Software such as "DataWarrior", "ChemDraw" was also used.
