@@ -1,0 +1,3 @@
+[Original spreadsheet of hits screened by Dr. Inna Krieger](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FNsp15_Rana_Sac1%25262_DR_toShare.xlsx&wdOrigin=BROWSELINK)
+
+[Updated spreadsheet of hits screened containing triage comments](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FTriage_Nsp15_Rana_Sac1%25262_DR_toShare.xlsx&wdOrigin=BROWSELINK)
