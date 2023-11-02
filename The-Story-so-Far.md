@@ -1,3 +1,5 @@
+### **Hits triage and selection**
+
 Dr. Xin Qiu in Prof. Matthew Todd's lab at University College London (UCL) did Hits Triage on the 68 shared hits.
 
 7 Commercially available hits will be sent to TAMU from the suppliers for re-testing to confirm their activities.
