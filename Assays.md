@@ -1,0 +1,1 @@
+A fluorescence-based assay was used, based on Prof. James Sacchettini's earlier work, which can be found [here](https://www.jbc.org/article/S0021-9258(20)69829-5/fulltext).
