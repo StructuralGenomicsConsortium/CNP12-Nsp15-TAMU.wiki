@@ -1,4 +1,4 @@
-###**Hits triage and selection**
+### **Hits triage and selection**
 
 Dr. Xin Qiu in Prof. Matthew Todd's lab at University College London (UCL) did Hits Triage on the 68 shared hits.
 
@@ -29,4 +29,8 @@ Some online tools (free of charge) were used to assist with triage:
 
 [Aggregation Adivsor](https://advisor.bkslab.org/)
 
-Software such as "DataWarrior", "ChemDraw" was also used.
+Software such as "DataWarrior", and "ChemDraw" were also used.
+
+### **Hits Repurchase and Retesting**
+
+Dr.Anwar Hossain repurchased and registered these [compounds]() following the SOP: Core-D purchase > Receive at the UNC/UCL > Register at the signals for RA ID > Make stocks > Ship to the biologist for screening, and shipped the compounds to Dr. Inna Krieger for re-testing.   
