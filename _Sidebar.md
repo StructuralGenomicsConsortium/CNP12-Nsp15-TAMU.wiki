@@ -9,14 +9,6 @@
 
 [[What is Known About Nsp15 (ribonuclease)]]
 
-### Generative Predictions vs Docking
-
-[[Strategy and Comparison of Approaches]]
-
-[[Predictions Made]]
-
-[[Enumeration of Libraries Around Novel Cores]]
-
 ### Synthetic Chemistry
 [[Synthetic Chemistry Overview]]
 
