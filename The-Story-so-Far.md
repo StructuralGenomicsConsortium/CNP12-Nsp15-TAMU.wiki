@@ -40,4 +40,4 @@ Core-D purchase > Receive at the UNC/UCL > Register at the signals for RA ID > M
 
 ### _**Hits retesting suspended**_
 
-The TAMU team are waiting for a new postdoc to join and test the compounds before the end of the year. The previous postdoc who did the first round of testing left the team.
+The TAMU team are waiting for a new postdoc to join and test the compounds, hopefully before the end of this year. The previous postdoc who did the first round of testing left the team.
