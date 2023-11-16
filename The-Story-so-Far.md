@@ -18,6 +18,6 @@ Core-D purchase > Receive at the UNC/UCL > Register at the signals for RA ID > M
 
 The TAMU team are waiting for a new postdoc to join and test the compounds, hopefully before the end of this year. The previous postdoc who did the first round of testing left the team.
 
-**Hits sent to Duke University for testing**
+###_**Hits sent to Duke University for testing**_
 
 An aliquot of the seven re-purchased hits was sent to Prof. Nick Heaton at Duke University from UNC and was received on 15/11/2023.
