@@ -6,30 +6,6 @@ Dr. Xin Qiu in Prof. Matthew Todd's lab at University College London (UCL) did H
 
 A spreadsheet containing the details of the hits and the triage comments can be found [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FTriage_Nsp15_Rana_Sac1%25262_DR_toShare.xlsx&wdOrigin=BROWSELINK).
 
-Hits triage is based on the following principles:
-
-Good dose response plot. 
-
-Possibility of analogue expansion. 
-
-No high potential aggregator. 
-
-Passed PAINS filters. 
-
-Available and Affordable.
-
-
-Some online tools (free of charge) were used to assist with triage:
-
-[Stoplight](https://stoplight.mml.unc.edu/)
-
-[Swissadme](http://www.swissadme.ch/)
-
-[Liability](https://liability.mml.unc.edu/)
-
-[Aggregation Adivsor](https://advisor.bkslab.org/)
-
-Software such as "DataWarrior", and "ChemDraw" were also used.
 
 ### **Hits Repurchase and Retesting**
 
