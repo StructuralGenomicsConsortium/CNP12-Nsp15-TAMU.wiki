@@ -21,3 +21,5 @@ The TAMU team are waiting for a new postdoc to join and test the compounds, hope
 ### **Hits sent to Duke University for testing**
 
 An aliquot of the seven re-purchased hits was sent to Prof. Nick Heaton at Duke University from UNC and was received on 15/11/2023.
+
+Prof. Heaton released the testing results (using a fluorescence-based assay) and two of the seven compounds showed very good activities. Prof. Heaton's lab is conducting a control test (using compound+probe, no Nsp15) to ensure that they are not false positives. 
