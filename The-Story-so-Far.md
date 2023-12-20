@@ -2,7 +2,7 @@
 
 Dr. Xin Qiu in Prof. Matthew Todd's lab at University College London (UCL) did Hits Triage on the 68 shared hits.
 
-7 Commercially available hits will be sent to TAMU from the suppliers for re-testing to confirm their activities.
+7 Commercially available hits have been sent to TAMU for re-testing to confirm their activities.
 
 A spreadsheet containing the details of the hits and the triage comments can be found [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FTriage_Nsp15_Rana_Sac1%25262_DR_toShare.xlsx&wdOrigin=BROWSELINK).
 
