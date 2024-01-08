@@ -13,13 +13,18 @@ Dr.Anwar Hossain at the Structural Genomics Consortium (SGC) at the University o
 
 Core-D purchase > Receive at the UNC/UCL > Register at the signals for RA ID > Make stocks > Ship to the biologist for screening, and shipped one [stock](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2F20231101%2520AViDD%2520Inna_NSP15_7%2520Cmpd_%2520AViDD2148.xlsx&wdOrigin=BROWSELINK) to Dr. Inna Krieger for re-testing.   
 
-
-### _**Hits retesting suspended**_
-
-The TAMU team are waiting for a new postdoc to join and test the compounds, hopefully before the end of this year. The previous postdoc who did the first round of testing left the team.
-
 ### **Hits sent to Duke University for testing**
 
 An aliquot of the seven re-purchased hits was sent to Prof. Nick Heaton at Duke University from UNC and was received on 15/11/2023.
 
-Prof. Heaton released the testing results (using a fluorescence-based assay) and two of the seven compounds showed very good activities. Prof. Heaton's lab is conducting a control test (using compound+probe, no Nsp15) to ensure that they are not false positives. 
+Prof. Heaton released the testing results (using a fluorescence-based assay) and two of the seven compounds showed very good activities. The raw data can be found [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FHeaton%2520NSP15%2520Data.pptx&wdOrigin=BROWSELINK). Prof. Heaton's lab is conducting a control test (using compound+probe, no Nsp15) to ensure that they are not false positives. 
+
+### **Testing results from TAMU**
+The results of the seven re-purchased hits can be found [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FUCL_nsp15_mols_IC50_dec23%2520added%2520sol..xlsx&wdOrigin=BROWSELINK). The results are in alignment with the results from Duke University.  
+
+Data of a few new hits was released and can be found [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FR1series_IC50s_dec23_2.xlsx&wdOrigin=BROWSELINK). 
+
+These compounds will be tested again with fresh protein soon and Dr. Inna Kriger is conducting a control test to ensure that they are not false positives.
+
+### **Solubility data**
+The solubility of the seven re-purchased hits was measured by Analiza, Inc.. However, the two repurchased hits with best inhibition results have low solubility. The solubility data was included in this [Excelsheet](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FUCL_nsp15_mols_IC50_dec23%2520added%2520sol..xlsx&wdOrigin=BROWSELINK), which has attracted attention.
