@@ -1,10 +1,8 @@
-### **Hits triage and selection**
+### **Hit triage, selection, repurchase and retesting**
 
-Following the triage of the hits from the original screen (see the [Origins page](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/wiki/Origins-of-this-Project)), 7 commercially available hits (shown [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FTriage_Nsp15_Rana_Sac1%25262_DR_toShare.xlsx&wdOrigin=BROWSELINK)) were sent to TAMU for re-testing to confirm their activities.
+Following the triage of the hits from the original screen (see the [Origins page](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/wiki/Origins-of-this-Project)), data shown [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FTriage_Nsp15_Rana_Sac1%25262_DR_toShare.xlsx&wdOrigin=BROWSELINK) Anwar Hossain repurchased and stocked them ([data on the 7](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2F20231023%2520AViDD%2520Sample%2520Prep%2520NSP15%2520Inna_Ref%2520Xin%2520UCL.xlsx&wdOrigin=BROWSELINK)) and sent them to TAMU for re-testing to confirm their activities.
 
-### **Hits Repurchase and Retesting**
-
-Dr.Anwar Hossain at the Structural Genomics Consortium (SGC) at the University of North Carolina at Chapel Hill (UNC) repurchased and stocked these [compounds](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2F20231023%2520AViDD%2520Sample%2520Prep%2520NSP15%2520Inna_Ref%2520Xin%2520UCL.xlsx&wdOrigin=BROWSELINK) following the SOP:
+following the SOP:
 
 Core-D purchase > Receive at the UNC/UCL > Register at the signals for RA ID > Make stocks > Ship to the biologist for screening, and shipped one [stock](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2F20231101%2520AViDD%2520Inna_NSP15_7%2520Cmpd_%2520AViDD2148.xlsx&wdOrigin=BROWSELINK) to Dr. Inna Krieger for re-testing.   
 
