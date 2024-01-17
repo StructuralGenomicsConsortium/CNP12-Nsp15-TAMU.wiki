@@ -1,14 +1,10 @@
 ### **Hit triage, selection, repurchase and retesting**
 
-Following the triage of the hits from the original screen (see the [Origins page](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/wiki/Origins-of-this-Project)), data shown [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FTriage_Nsp15_Rana_Sac1%25262_DR_toShare.xlsx&wdOrigin=BROWSELINK) Anwar Hossain repurchased and stocked them ([data on the 7](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2F20231023%2520AViDD%2520Sample%2520Prep%2520NSP15%2520Inna_Ref%2520Xin%2520UCL.xlsx&wdOrigin=BROWSELINK)) and sent them to TAMU for re-testing to confirm their activities.
-
-following the SOP:
-
-Core-D purchase > Receive at the UNC/UCL > Register at the signals for RA ID > Make stocks > Ship to the biologist for screening, and shipped one [stock](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2F20231101%2520AViDD%2520Inna_NSP15_7%2520Cmpd_%2520AViDD2148.xlsx&wdOrigin=BROWSELINK) to Dr. Inna Krieger for re-testing.   
+Following the triage of the hits from the original screen (see the [Origins page](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/wiki/Origins-of-this-Project)), data shown [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FTriage_Nsp15_Rana_Sac1%25262_DR_toShare.xlsx&wdOrigin=BROWSELINK) Anwar Hossain repurchased and stocked them ([data on the 7](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2F20231023%2520AViDD%2520Sample%2520Prep%2520NSP15%2520Inna_Ref%2520Xin%2520UCL.xlsx&wdOrigin=BROWSELINK)) and [shipped aliquots](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2F20231101%2520AViDD%2520Inna_NSP15_7%2520Cmpd_%2520AViDD2148.xlsx&wdOrigin=BROWSELINK) to TAMU (Inna Krieger) for re-testing to confirm their activities.
 
 ### **Hits sent to Duke University for testing**
 
-An aliquot of the seven re-purchased hits was sent to Prof. Nick Heaton at Duke University from UNC and was received on 15/11/2023.
+Another aliquot of the seven re-purchased hits was sent from UNC to Nick Heaton (Duke University), received Nov 15th 2023.
 
 Prof. Heaton released the testing results (using a fluorescence-based assay) and two of the seven compounds showed very good activities. The raw data can be found [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FHeaton%2520NSP15%2520Data.pptx&wdOrigin=BROWSELINK). Prof. Heaton's lab is conducting a control test (using compound+probe, no Nsp15) to ensure that they are not false positives. 
 
