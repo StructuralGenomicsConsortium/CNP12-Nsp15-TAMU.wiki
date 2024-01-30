@@ -21,4 +21,4 @@ The solubility of the initial seven re-purchased hits was measured by Analiza, I
 
 22 analogues were developed based on the structure of the two most promising compounds. Data can be found [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FNsp15%252C%2520first%25207%2520hits%252C%2520analogues.pptx&wdOrigin=BROWSELINK)
 
-16 Commercially available analogues and starting materials for synthesizing the other 6 analogues were ordered.
+16 Commercially available analogues and starting materials for synthesizing the other 6 analogues were ordered. These 6 analogues will be made in house
