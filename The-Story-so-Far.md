@@ -10,7 +10,7 @@ Results from the testing of the same seven compounds at Duke (using a fluorescen
 
 The results are in alignment, with the most promising compounds being identified: 
 
-Both labs are conducting a protein-free control experiment (using compound+probe, no Nsp15) to ensure that they are not false positives via assay interference. 
+Both labs conducted a protein-free control experiment (using compound+probe, no Nsp15, TAMU; using probe+Nsp15, add compound after 1h, Duke) to ensure that they are not false positives via assay interference. 
 
 Data from new testing that revealed a few new hits was released (when?) and can be found [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FR1series_IC50s_dec23_2.xlsx&wdOrigin=BROWSELINK). 
 
