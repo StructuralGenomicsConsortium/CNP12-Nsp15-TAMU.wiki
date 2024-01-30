@@ -8,11 +8,11 @@ Results from the testing of the seven re-purchased hits at TAMU can be found [he
 
 Results from the testing of the same seven compounds at Duke (using a fluorescence-based assay) showed that two of the seven compounds showed promising activity ([data](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FHeaton%2520NSP15%2520Data.pptx&wdOrigin=BROWSELINK).
 
-The results are in alignment, with the most promising compounds being identified: 
+The results are in alignment, with the most promising compounds being identified. 22 analogues were developed based on the structure of the two most promising compounds. Data can be found [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FNsp15%252C%2520first%25207%2520hits%252C%2520analogues.pptx&wdOrigin=BROWSELINK)
 
 Both labs conducted a protein-free control experiment (using compound+probe, no Nsp15, TAMU; using probe+Nsp15, add compound after 1h, Duke) to ensure that they are not false positives via assay interference. 
 
-Data from new testing that revealed a few new hits was released (when?) and can be found [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FR1series_IC50s_dec23_2.xlsx&wdOrigin=BROWSELINK). 
+There are new testing going on at TAMU and new hits will be released once confirmed (when?)
 
 ### **Solubility data**
 The solubility of the initial seven re-purchased hits was measured by Analiza, Inc.. The two hits with best inhibition results have low solubility. The solubility data was included in this [Excelsheet](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FUCL_nsp15_mols_IC50_dec23%2520added%2520sol..xlsx&wdOrigin=BROWSELINK).
