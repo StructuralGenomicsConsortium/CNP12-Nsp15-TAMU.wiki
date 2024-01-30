@@ -6,7 +6,7 @@ Another aliquot of the seven re-purchased hits was sent from UNC to Nick Heaton 
 
 Results from the testing of the seven re-purchased hits at TAMU can be found [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FUCL_nsp15_mols_IC50_dec23%2520added%2520sol..xlsx&wdOrigin=BROWSELINK).
 
-Results from the testing of the same seven compounds at Duke (using a fluorescence-based assay) showed that two of the seven compounds showed promising activity ([data](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FHeaton%2520NSP15%2520Data.pptx&wdOrigin=BROWSELINK).
+Results from the testing of the same seven compounds at Duke (using a fluorescence-based assay) showed that two of the seven compounds showed promising activity ([data])(https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FHeaton%2520NSP15%2520Data.pptx&wdOrigin=BROWSELINK).
 
 The results are in alignment, with the most promising compounds being identified. 
 
