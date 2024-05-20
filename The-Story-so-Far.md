@@ -6,6 +6,10 @@ Linkage to all the data are available [here](https://github.com/StructuralGenomi
 
 3. Extra data； solubility of RA-0010874 and RA-0011688 were low. The 7 repurchased compounds were sent for antiviral testing and non were active at 20uM screened against SARS-CoV-2 in A549 cells; no toxicity either.
 
-4. Da at TAMU tested the 21 analogues and generated Dose-Response curves. Da will test at more points to confirm activity. Jelena at UCL tested the compounds at 100 uM concentration, her results in line with Da's results. Jelena also observed Color change and/or precipitation for some compounds. Xin analyzed these data and did some initial SAR study, which can be found
+4. Da at TAMU tested the 21 analogues and generated Dose-Response curves. Most analogues of RA-0011688 were found inactive. Some analogues of RA-0010874 showed increased activity, among which RA-0025381 was found the most potent. Jelena at UCL tested the compounds at 100 uM concentration, her results in line with Da's results. Jelena also observed Color change and/or precipitation for some compounds. Xin analyzed these data and did some initial SAR study, which can be found
 [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/files/14976500/Github.15042024.pptx).
+
+5. Based on the above results, a second expansion on RA-0010874 is on going, details can be found [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/7)
+
+6. However, RA-0025381 was found assay interfering at TAMU and UCL. An aliquot of RA-0025381 is going to be shipped from TAMU to Duke for cross checking. The reason for doing so can be found [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/8).
 
