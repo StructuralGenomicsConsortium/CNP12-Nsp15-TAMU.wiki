@@ -1,6 +1,6 @@
 Linkage to all the data are available [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/5)
 
-1. TAMU shared data of 68 hits (from a library of Sacchettini's lab) against SARS-COV-2 Nsp15 using **FRET assay**. After hits triage, 7 compounds were repurchased and sent to TAMU (Sacchettini's lab) and Duke (Heaton's lab) for re-testing to confirm activity.
+1. TAMU shared data of 68 hits (from a library of Sacchettini's lab) against SARS-COV-2 Nsp15 using **FRET assay**. After hits triage, 7 compounds were repurchased and sent to TAMU (Sacchettini's lab) and DKU (Heaton's lab) for re-testing to confirm activity.
 
 2. Two hits: RA-0010874 and RA-0011688 were confirmed after receiving data from both labs. Xin completed hits expansion, which including 16 commercial analogues and 5 in-house synthesized analogues. 
 
@@ -11,5 +11,6 @@ Linkage to all the data are available [here](https://github.com/StructuralGenomi
 
 5. Based on the above results, a second expansion on RA-0010874 is on going, details can be found [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/7)
 
-6. However, RA-0025381 was found assay interfering at TAMU and UCL. An aliquot of RA-0025381 is going to be shipped from TAMU to Duke for cross checking. The reason for doing so can be found [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/8).
+6. However, RA-0025381 was found assay interfering at TAMU and UCL. An aliquot of RA-0025381 was shipped from TAMU to DKU for cross checking. The reason for doing so can be found [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/8).
 
+7. RA-0025381 along with other active compounds were not found assay interfering in DKU's assay. Also RA-0010874 was not assay interfering in TAMU's bleaching assay.
