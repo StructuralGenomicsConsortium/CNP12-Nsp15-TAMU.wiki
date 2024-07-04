@@ -13,4 +13,11 @@ Linkage to all the data are available [here](https://github.com/StructuralGenomi
 
 6. However, RA-0025381 was found assay interfering at TAMU and UCL. An aliquot of RA-0025381 was shipped from TAMU to DKU for cross checking. The reason for doing so can be found [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/8).
 
-7. RA-0025381 along with other active compounds were not found assay interfering in DKU's assay. Also RA-0010874 was not assay interfering in TAMU's bleaching assay.
+7. RA-0025381 along with other active compounds were not found assay interfering in DKU's assay. 
+
+RA-0010874 was not assay interfering in TAMU's bleaching assay.
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/assets/147162201/9d0ef353-7177-498c-b543-b29dbe518284)
+
+
+8. Based on the info we have, a family of RA-0010874 analogues were synthesized with the quinoline structure intact and modification on the triazole ring. These analogues, together with a few analogues synthesized earlier were shipped to TAMU and DKU for testing. Their structures can be found [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/blob/main/File%20Folder/Second%20expansion.cdxml)
