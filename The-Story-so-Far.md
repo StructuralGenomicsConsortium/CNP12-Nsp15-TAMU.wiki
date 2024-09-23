@@ -20,7 +20,12 @@ An aliquot of RA-0025381 and other analogues was shipped from TAMU to DKU for cr
 
 Based on the information we have, a family of RA-0010874 analogues has been synthesized, retaining the quinoline structure with modifications on the triazole ring. These analogues, along with a few previously synthesized compounds (**33** in total), were shipped to TAMU and DKU for testing. Their structures can be found [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/blob/main/File%20Folder/Second%20expansion.cdxml). The data of the first and the second expansion were combined in [Issue 10](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/10).
 
-Most of the analogues were inactive in TAMU and DKU's assays, but the analogues synthesized during the first expansion were eventually confirmed as true hits in UCL's gel-based assay. An SAR can be concluded as below:
+Most of the analogues were inactive in TAMU and DKU's assays, but the analogues synthesized during the first expansion were eventually confirmed as true hits in UCL's gel-based assay. 
+
+![image](https://github.com/user-attachments/assets/af5a8e48-22ab-4f44-b2bd-033eb06fc907)
+
+
+An SAR can be concluded as below:
 ![image](https://github.com/user-attachments/assets/f1ff49b3-4eaf-4f7b-8582-dd4b12d8ab97)
 
 Further expansion on the quinoline ring is ongoing.
