@@ -1,15 +1,20 @@
-Linkage to all the data are available [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/5)
+Links to all the data are available [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/5)
 
-TAMU shared data of 68 hits (from a library of Sacchettini's lab) against SARS-COV-2 Nsp15 using FRET assay (**Figure 1**, from TAMU). After hits triage (details in [Issue 1](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/1)), 7 compounds were repurchased and sent to TAMU (Sacchettini's lab) and DKU (Heaton's lab) from UNC for re-testing to confirm activity.Extra data: the 7 repurchased compounds were sent for antiviral testing and non were active at 20uM screened against SARS-CoV-2 in A549 cells; no toxicity either. These results are presumably due to the compounds not being potent enough.
+Sacchettini's Lab at Texas A&M University (TAMU) shared data of [68 hits](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FStructuralGenomicsConsortium%2FCNP12-Nsp15-TAMU%2Fmain%2FTriage_Nsp15_Rana_Sac1%25262_DR_toShare.xlsx&wdOrigin=BROWSELINK) (from a library of Sacchettini's lab) against SARS-COV-2 Nsp15 using FRET assay (**Figure 1**, from TAMU). After hits triage (details in [Issue 1](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/1)), 7 compounds were repurchased and sent to TAMU (Sacchettini's lab) and Duke University (DKU, Heaton's lab) from UNC for re-testing to confirm activity. 
 
 ![image](https://github.com/user-attachments/assets/d937f6b2-c12d-40da-9e63-3d3606ed0ecd)
 
 **Figure 1** FRET assay mechanism.
 
-Two hits, **RA-0010874** and **RA-0011688**, were confirmed after receiving data from both labs. Hit expansion was completed, including 16 commercial analogues and 5 in-house synthesized analogues.
+Two hits, **RA-0010874** and **RA-0011688** (**Figure 2**), with reproducible IC50 were confirmed after receiving data from both labs. Hit expansion was completed, including 16 commercial analogues and 5 in-house synthesized analogues. (Click [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/files/14976600/Github.15042024.pptx) for their structures and data）.
 
 ![image](https://github.com/user-attachments/assets/6b282d01-41de-4b07-bcb8-ee7cc04c37e7)
 ![image](https://github.com/user-attachments/assets/25c4f62e-c80b-4976-b7ae-84969cad029d)
+
+**Figure 2** Structures of RA-0010874 and RA-0011688
+
+Extra data: the 7 repurchased compounds were sent for antiviral testing and non were active at 20uM screened against SARS-CoV-2 in A549 cells; no toxicity either. These results are presumably due to the compounds not being potent enough.
+
 
 Most analogues of **RA-0011688** were found to be inactive. Some analogues of **RA-0010874** showed increased activity, with **RA-0025381** identified as the most potent. As a result, **RA-0011688** was discarded due to difficulties in analogue expansion, and we shifted focus to the **RA-0010874** series. However, TAMU conducted a bleaching test, revealing that the active compounds in the **RA-0010874** series, apart from the parent compound, were assay-interfering.
 
