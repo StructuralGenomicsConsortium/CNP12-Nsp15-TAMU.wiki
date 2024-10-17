@@ -35,7 +35,7 @@ Most of the analogues were inactive in TAMU's and DKU's assays, but the analogue
 ![image](https://github.com/user-attachments/assets/af5a8e48-22ab-4f44-b2bd-033eb06fc907)
 
 
-An SAR can be concluded as below:
+From evaluating the structures of the hits and non-hits, an SAR can be concluded as below:
 ![image](https://github.com/user-attachments/assets/f1ff49b3-4eaf-4f7b-8582-dd4b12d8ab97)
 
 Further expansion on the quinoline ring is ongoing.
