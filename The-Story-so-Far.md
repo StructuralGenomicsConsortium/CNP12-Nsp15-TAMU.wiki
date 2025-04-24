@@ -26,18 +26,9 @@ Most analogues of **RA-0011688** were found to be inactive. However, some analog
 
 **Figure 4** Bleaching assay.
 
-An aliquot of RA-0025381 and other analogues were shipped from TAMU to DKU for cross-checking. Gladly it's not assay interfering in DKU's assay because they used a different Probe: 6-FAM (fluorescein) fluorophore, while TAMU uses: TAMRA. The acquiring of IC50 is ongoing in Heaton's lab at DKU.
+Further expansion around hit RA-0010874 was conducted, and the details are discussed in this [issue](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/10).
 
-Based on the information we have, a family of RA-0010874 analogues has been synthesized, retaining the quinoline structure with modifications on the triazole ring. These analogues, along with a few previously synthesized compounds (**33** in total), were shipped to TAMU and DKU for testing. Their structures can be found [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/blob/main/File%20Folder/Second%20expansion.cdxml). The data of the first and the second expansion were combined in [Issue 10](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/10).
+With continued screening at the Sacchettini Lab, several additional hits were identified, including **thiophene** and **lumogallion** compounds.
 
-Most of the analogues were inactive in TAMU's and DKU's assays, but the analogues synthesized during the first expansion were eventually confirmed as true hits in UCL's gel-based assay. Unlike the FRET assay, which measures fluorescence, the gel assay is more reliable as it measures enzyme activity. Nsp15 can cleave RNA with a uridine residue, so if it is inhibited, the band on the gel appears differently.
-
-![image](https://github.com/user-attachments/assets/af5a8e48-22ab-4f44-b2bd-033eb06fc907)
-
-
-From evaluating the structures of the hits and non-hits, an SAR can be concluded as below:
-![image](https://github.com/user-attachments/assets/f1ff49b3-4eaf-4f7b-8582-dd4b12d8ab97)
-
-Further expansion on the quinoline ring is ongoing.
-
-
+Details on the **hit-to-lead expansion for thiophene compounds** can be found [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/14). 
+Information on the **synthesis of lumogallion analogues **is available [here](https://github.com/StructuralGenomicsConsortium/CNP12-Nsp15-TAMU/issues/13).
